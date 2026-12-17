@@ -158,26 +158,3 @@ También incluye `render.yaml` para publicarlo en Render con HTTPS. El perfil `p
 exige todos los secretos por variables de entorno y desactiva la consola H2 y el usuario demo.
 Detalles, variables y pasos en [docs/DESPLIEGUE.md](docs/DESPLIEGUE.md).
 
-## Pruebas
-
-```bash
-cd backend && mvn test          # 136 pruebas + cobertura JaCoCo (target/site/jacoco/index.html)
-cd frontend && npm test         # 40 pruebas con Vitest y Testing Library
-cd frontend && npm run coverage # cobertura del frontend (carpeta coverage/)
-cd frontend && npm run lint && npm run build
-```
-
-Cobertura: backend 96 % de líneas, frontend 84 %. Incluye una prueba de punta a punta (`RecorridoCompletoTest`)
-que recorre la venta completa solo por la API. El detalle de casos por requisito, las pruebas manuales y los
-errores encontrados están en [docs/PRUEBAS.md](docs/PRUEBAS.md).
-
-## Estado
-
-- [x] Fase 0 – Estructura del proyecto
-- [x] Fase 1 – Productos y preguntas frecuentes
-- [x] Fase 2 – PLN y flujo de conversación
-- [x] Fase 3 – Autenticación (JWT + BCrypt)
-- [x] Fase 4 – Datos personales cifrados
-- [x] Fase 5 – Contrato PDF y firma digital
-- [x] Fase 6 – Pruebas
-- [x] Fase 7 – Despliegue
